@@ -1,0 +1,47 @@
+body{
+    text-align: center;
+    background-color: aqua;
+    font-size: 20px;
+    padding: 20px;
+    margin: 10px;
+}
+.form-section{
+    border: 2px solid black;
+    border-radius: 5px;
+    display: flex;
+}
+.productlist{
+    border-top: 10px;
+    border-bottom: 10px;
+    border-radius: 5px;
+
+}
+#btn{
+    text-align: center;
+    color: black;
+    background-color: red;
+    width: 20%;
+    height: 100%;
+    
+}
+#btn:hover{
+    background-color: green;
+}
+#name{
+    border: 2px solid black;
+    justify-items: center;
+    height: 30px;
+    padding: 20px;
+    margin: 10px;
+}
+#price{
+    border: 2px solid black;
+    justify-items: center;
+    height: 30px;
+    padding: 20px;
+    margin: 10px;
+}
+input{
+    width: 80%;
+    height: 50%;
+}

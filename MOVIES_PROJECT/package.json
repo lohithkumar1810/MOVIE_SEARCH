@@ -1,0 +1,22 @@
+{
+  "name": "movies_project",
+  "version": "1.0.0",
+  "description": "This is a project for movies",
+  "repository": {
+    "type": "git",
+    "url": "lohithkumar1810"
+  },
+  "license": "MIT",
+  "author": "Lohith Kumar",
+  "type": "commonjs",
+  "main": "index.js",
+  "scripts": {
+    "test": "echo \"Error: no test specified\" && exit 1",
+    "start": "node app.js",
+    "dev": "nodemon app.js"
+  },
+  "dependencies": {
+    "dotenv": "^17.3.1",
+    "nodemon": "^3.1.13"
+  }
+}
